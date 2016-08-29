@@ -18,10 +18,10 @@ _(Please Note: Usually HW will be due Midnight)_
     * Add your site address to this wiki page.
 
 ## Reading ##
-    * Lopes, Dominic M McIver. 2001. “The Ontology of Interactive Art.” Journal of Aesthetic Education 35 (4): 65–81. doi:10.2307/3333787.
-        * [https://www.jstor.org/stable/3333787?seq=1#page_scan_tab_contents](https://www.jstor.org/stable/3333787?seq=1#page_scan_tab_contents)
-    * What is "Interaction Design"
-        * [https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/interaction-design-brief-intro](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/interaction-design-brief-intro)
+* Lopes, Dominic M McIver. 2001. “The Ontology of Interactive Art.” Journal of Aesthetic Education 35 (4): 65–81. doi:10.2307/3333787.
+    * [https://www.jstor.org/stable/3333787?seq=1#page_scan_tab_contents](https://www.jstor.org/stable/3333787?seq=1#page_scan_tab_contents)
+* What is "Interaction Design"
+    * [https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/interaction-design-brief-intro](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/interaction-design-brief-intro)
 
 ### Add Your Homework
 _(If it will not let you save. Wait and try again later. It most likely means someone else is actively saving/editing at that moment.)_
