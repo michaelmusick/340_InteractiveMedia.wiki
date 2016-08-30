@@ -27,3 +27,4 @@ _(Please Note: Usually HW will be due Midnight)_
 _(If it will not let you save. Wait and try again later. It most likely means someone else is actively saving/editing at that moment.)_
 * Michael Musick -- [GitHub Pages](https://michaelmusick.github.io) - [michael.musick@umontana.edu](mailto:michael.musick@umontana.edu) -- any other comments
 * Michael Musick -- [GitHub Pages](https://michaelmusick.github.io) - [michael.musick@umontana.edu](mailto:michael.musick@umontana.edu) -- any other comments
+* Connor Case -- [GitHub Pages](https://caseconnorb.github.io) - [connor.case@umontana.edu](mailto:connor.case@umontana.edu) -- Did I do this right?
