@@ -29,3 +29,4 @@ _(If it will not let you save. Wait and try again later. It most likely means so
 * Michael Musick -- [GitHub Pages](https://michaelmusick.github.io) - [michael.musick@umontana.edu](mailto:michael.musick@umontana.edu) -- any other comments
 * Connor Case -- [GitHub Pages](https://caseconnorb.github.io) - [connor.case@umontana.edu](mailto:connor.case@umontana.edu) -- Did I do this right?
 * Colby Lorch -- [GitHub Pages](https://colbyjackl.github.io) - [colby.lorch@umontana.edu](mailto:colby.lorch@umontana.edu) -- Hopefully this worked
+* Cody R. Decker -- [GitHub Pages](https://CRDecker96.github.io) - [cody.decker@umontana.edu](mailto:cody.decker@umontana.edu) -- I have no idea what I'm doing.  
