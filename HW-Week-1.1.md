@@ -32,3 +32,4 @@ _(If it will not let you save. Wait and try again later. It most likely means so
 * Cody R. Decker -- [GitHub Pages](https://CRDecker96.github.io) - [cody.decker@umontana.edu](mailto:cody.decker@umontana.edu) -- I have no idea what I'm doing.  
 * Xijie Ren -- [GitHub Pages](https://Xijie1.github.io) - [xijie.ren@umontana.edu](mailto:xijie.ren@umontana.edu) -- Did i get it?
 * Marcus Milyko -- [GitHub Pages](https://akasharose.github.io) - [marcus.milyko@umontana.edu](mailto:marcus.milyko@umontana.edu) -- Well, let's see how much I broke it.
+* Nic Goodrich -- [GitHub Pages](https://goodrichnic.github.io/) - [nicolas.goodrich@umontana.edu](mailto:nicolas.goodrich@umontana.edu) -- 
