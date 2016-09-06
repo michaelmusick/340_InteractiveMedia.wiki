@@ -42,3 +42,4 @@ _(Press the edit button to the top-right of this window. Press save page below t
 - Xijie Ren - [Blog Entry](https://github.com/Xijie1/Xijie1.github.io/tree/master/HW) - [Sketch](https://xijie1.github.io/HW/)
 - Nic Goodrich - [Blog Entry](https://github.com/goodrichnic/goodrichnic.github.io/blob/master/documentation%20.md) - [Sketch](https://goodrichnic.github.io/)
 - Stephen Round -[Blog Entry](https://github.com/StephenRound/StephenRound.github.io/blob/master/README.md) - [Sketch](https://stephenround.github.io/week1.1/)
+-Kyle Gustafson - [Blog Entry](https://github.com/SN0WH0USE/SN0WH0USE.github.io/blob/master/read.me)    [Sketch](https://github.com/SN0WH0USE/SN0WH0USE.github.io/blob/master/sketch.js)
