@@ -36,7 +36,7 @@
 ### Add Your Homework
 _(Press the edit button to the top-right of this window. Press save page below this window when done)_
 
-- Michael Musick - [Blog Entry](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/340/classEx/week-1-1) - [Sketch](michaelmusick.github.io/191/HW-2-1/)
+- Michael Musick - [Blog Entry](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/340/classEx/week-1-1) - [Sketch](https://michaelmusick.github.io/191/HW-2-1/)
 - Cody R. Decker - [Blog Entry](https://github.com/CRDecker96/CRDecker96.github.io/tree/master/week-1) - [Sketch](https://crdecker96.github.io/week-1/)
 - Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-1) - [Sketch](https://caseconnorb.github.io/week-1/)
 - Xijie Ren - [Blog Entry](https://github.com/Xijie1/Xijie1.github.io/tree/master/HW) - [Sketch](https://xijie1.github.io/HW/)
