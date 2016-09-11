@@ -23,4 +23,4 @@ Add Your Homework
 
 -	Michael Musick - [Blog Entry](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/340/classEx/week-1-1) - [Sketch](https://michaelmusick.github.io/340/classEx/week-1-1/)
 -	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-2) - [Sketch](https://caseconnorb.github.io/week-2/)
--       Stephen Round - [Blog Entry](https://github.com/StephenRound/StephenRound.github.io/blob/master/week2.1/README.md) - [Sketch](https://StephenRound.github.io/week2.1sketch/)
+-       Stephen Round - [Blog Entry](https://github.com/StephenRound/StephenRound.github.io/blob/master/week2.1/README.md) - [Sketch](https://StephenRound.github.io/week2.1/week2.1sketch/)
