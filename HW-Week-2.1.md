@@ -22,3 +22,5 @@ Add Your Homework
 *(Press the edit button to the top-right of this window. Press save page below this window when done)*
 
 -	Michael Musick - [Blog Entry](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/340/classEx/week-1-1) - [Sketch](https://michaelmusick.github.io/340/classEx/week-1-1/)
+-	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-2) - [Sketch](https://caseconnorb.github.io/week-2/)
+
