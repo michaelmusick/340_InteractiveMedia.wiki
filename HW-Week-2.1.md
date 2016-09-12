@@ -27,3 +27,4 @@ Add Your Homework
 -   Xijie Ren - [Blog Entry](https://github.com/Xijie1/Xijie1.github.io) - [Sketch](https://xijie1.github.io/HW_A2/)
 -       Marcus Milyko - [Blog Entry] (https://github.com/akasharose/akasharose.github.io/blob/master/Week%202.1%20Assignment/README.md) - [Sketch] (https://akasharose.github.io/Week%202.1%20Assignment/)
 -       Nic Goodrich - [Blog Entry] (https://goodrichnic.github.io/documentation.md) - [Sketch] (https://goodrichnic.github.io)
+-       Colby Lorch - [Blog Entry] (https://ColbyJackL.github.io/Week-2-Drawing/Read Me.md) - [Sketch] (https://ColbyJackL.github.io/Week-2-Drawing/)
