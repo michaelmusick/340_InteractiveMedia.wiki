@@ -25,7 +25,7 @@ Add Your Homework
 -	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-2) - [Sketch](https://caseconnorb.github.io/week-2/)
 -      Stephen Round - [Blog Entry](https://github.com/StephenRound/StephenRound.github.io/blob/master/week2.1/README.md) - [Sketch](https://StephenRound.github.io/week2.1/week2.1sketch/)
 -   Xijie Ren - [Blog Entry](https://github.com/Xijie1/Xijie1.github.io) - [Sketch](https://xijie1.github.io/HW_A2/)
--       Marcus Milyko - [Blog Entry] (https://github.com/akasharose/akasharose.github.io/blob/master/Week%202.1%20Assignment/README.md) - [Sketch] (https://akasharose.github.io/Week%202.1%20Assignment/)
+-       Marcus Milyko - [Blog Entry] (https://github.com/akasharose/akasharose.github.io/blob/master/Week%202.1%20Assignment) - [Sketch] (https://akasharose.github.io/Week%202.1%20Assignment/)
 -       Nic Goodrich - [Blog Entry] (https://github.com/goodrichnic/goodrichnic.github.io/blob/master/README.md) - [Sketch] (goodrichnic.github.io/HW_2.1/)
 -       Colby Lorch - [Blog Entry] (https://ColbyJackL.github.io/Week-2-Drawing/Read Me.md) - [Sketch] (https://ColbyJackL.github.io/Week-2-Drawing/)
 -	Kyle Gustafson - [Blog Entry](https://github.com/SN0WH0USE/SN0WH0USE.github.io/blob/master/HW-2-1/README.md) - [Sketch](https://SN0WH0USE.github.io/HW-2-1/)
