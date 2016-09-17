@@ -4,18 +4,20 @@ Week 3.2
 1.	Create a generative art sketch that includes (all of these):
 
 	-	A sketch that emerges over time according to;
-	-	One element controlled by the mouseX/Y or mousePressed.
-	-	One element that changes over time, independently of the mouse.
-	-	One element that is different every time you run the sketch.
+		-	Use of at least one continually updated/changed variable (ie. x++, y+=3, z=x+z) (aka. "variable math").
+		-	Use of at least one conditional control statement (if, for, while). (Look at the ball examples if need be.)
+	-	One GUI-like element that reacts or changes the sketch when mouseX/Y roles over it or mousePressed interacts with it.
 
 2.	READ AND WATCH *(Optional)*:
 
-	-	These are not required, just watch if you find them helpful!
-	-	[Variation basics: setup, draw, events, mouseX, mouseY](https://vimeo.com/channels/learningp5js/138327548)
-	-	[Create your own variables](https://vimeo.com/channels/learningp5js/138331676)
-	-	[Objects in JS](https://vimeo.com/channels/learningp5js/138327558)
-	-	[random() function](https://vimeo.com/channels/learningp5js/138327559)
-	-	[map() function](https://vimeo.com/channels/learningp5js/138331801)
+	-	_These are not required, just watch if you find them helpful!_
+    * 	Videos
+        *	[Conditional statements intro](https://vimeo.com/channels/learningp5js/138935676)
+        * [Solving the bouncing ball](https://vimeo.com/channels/learningp5js/138935675)
+        * [else, else if, AND, and OR](https://vimeo.com/channels/learningp5js/138935678)
+        * [boolean variables, buttons, etc.](https://vimeo.com/channels/learningp5js/138935677)
+        * [loops](https://vimeo.com/channels/learningp5js/139013336)
+        * [nested loops](https://vimeo.com/channels/learningp5js/139013372)
 
 Add Your Homework
 -----------------
