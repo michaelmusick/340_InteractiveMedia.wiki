@@ -26,3 +26,4 @@ Add Your Homework
 
 -	Michael Musick - [Blog Entry](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/340/classEx/week-1-1) - [Sketch](https://michaelmusick.github.io/340/classEx/week-1-1/)
 -       Stephen Round - [Blog Entry](https://github.com/StephenRound/StephenRound.github.io/tree/master/week3.1) - [Sketch](https://stephenround.github.io/week3.1/week3.1sketch/)
+-   Xijie Ren - [Blog Entry](https://github.com/Xijie1/Xijie1.github.io) - [Sketch](https://xijie1.github.io/HW_A3/)
