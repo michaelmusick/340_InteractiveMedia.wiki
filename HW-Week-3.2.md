@@ -28,3 +28,4 @@ Add Your Homework
 -       Stephen Round - [Blog Entry](https://github.com/StephenRound/StephenRound.github.io/tree/master/week3.1) - [Sketch](https://stephenround.github.io/week3.1/week3.1sketch/)
 -   Xijie Ren - [Blog Entry](https://github.com/Xijie1/Xijie1.github.io) - [Sketch](https://xijie1.github.io/HW_A3/)
 -	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-3) - [Sketch](https://caseconnorb.github.io/week-3/)
+-       Marcus Milyko - [Blog Entry](https://github.com/akasharose/akasharose.github.io/tree/master/Week%203.2%20Assignment) - [Sketch](https://akasharose.github.io/Week%203.2%20Assignment/)
