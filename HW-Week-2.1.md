@@ -30,4 +30,4 @@ Add Your Homework
 -       Colby Lorch - [Blog Entry] (https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/Week-2-Drawing) - [Sketch] (https://ColbyJackL.github.io/Week-2-Drawing/)
 -	Kyle Gustafson - [Blog Entry](https://github.com/SN0WH0USE/SN0WH0USE.github.io/blob/master/HW-2-1/README.md) - [Sketch](https://sn0wh0use.github.io/HW-2-1/p5%20w%202-1/)
 
-Cody Decker- [Blog Entry](https://github.com/CRDecker96/CRDecker96.github.io/blob/master/Week2HW/README.md) - [Sketch](https://github.com/CRDecker96/CRDecker96.github.io/blob/master/Week2HW/sketch.js)
+-       Cody Decker- [Blog Entry](https://github.com/CRDecker96/CRDecker96.github.io/blob/master/Week2HW/README.md) - [Sketch](https://github.com/CRDecker96/CRDecker96.github.io/blob/master/Week2HW/sketch.js)
