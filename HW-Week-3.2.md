@@ -30,3 +30,4 @@ Add Your Homework
 -	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-3) - [Sketch](https://caseconnorb.github.io/week-3/)
 -       Marcus Milyko - [Blog Entry](https://github.com/akasharose/akasharose.github.io/tree/master/Week%203.2%20Assignment) - [Sketch](https://akasharose.github.io/Week%203.2%20Assignment/)
 -	Nic Goodrich - [Blog Entry](https://github.com/goodrichnic/goodrichnic.github.io/blob/master/HW3.2/README.md) - [Sketch](https://goodrichnic.github.io/HW3.2/)
+-	Colby Lorch - [Blog Entry](https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/3_2Assignment/32Assignment.js) - [Sketch](https://ColbyJackL.github.io/340_InteractiveMedia/3_2Assignment/32Assignment.js/)
