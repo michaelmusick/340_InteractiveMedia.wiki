@@ -29,3 +29,4 @@ Add Your Homework
 -   Xijie Ren - [Blog Entry](https://github.com/Xijie1/Xijie1.github.io) - [Sketch](https://xijie1.github.io/HW_A3/)
 -	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-3) - [Sketch](https://caseconnorb.github.io/week-3/)
 -       Marcus Milyko - [Blog Entry](https://github.com/akasharose/akasharose.github.io/tree/master/Week%203.2%20Assignment) - [Sketch](https://akasharose.github.io/Week%203.2%20Assignment/)
+-	Nic Goodrich - [Blog Entry](https://github.com/goodrichnic/goodrichnic.github.io/blob/master/HW3.2/README.md) - [Sketch](https://goodrichnic.github.io/HW3.2/)
