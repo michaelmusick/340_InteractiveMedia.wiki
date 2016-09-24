@@ -13,3 +13,4 @@
 -
 
 #### Add your homework here
+-	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-4) - [Sketch](https://caseconnorb.github.io/week-4/)
