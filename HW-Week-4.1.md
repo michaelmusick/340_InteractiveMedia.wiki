@@ -17,4 +17,4 @@
 -       Stephen Round - [Blog Entry](https://github.com/StephenRound/StephenRound.github.io/tree/master/week4.1) - [Sketch](https://stephenround.github.io/week4.1/week4.1sketch/)
 -       Marcus Milyko - [Blog Entry] (https://github.com/akasharose/akasharose.github.io/tree/master/Week%204.1%20Assignment) - [Sketch] (https://akasharose.github.io/Week%204.1%20Assignment/)
 -   Xijie Ren - [Blog Entry](https://github.com/Xijie1/Xijie1.github.io) - [Sketch](https://xijie1.github.io/HW_A4/)
-- Nic Goodrich = [Blog Entry](https://github.com/goodrichnic/goodrichnic.github.io/blob/master/HW%204.1/README.md) - [Sketch](goodrichnic.github.io/HW 4.1/)
+- Nic Goodrich = [Blog Entry](https://github.com/goodrichnic/goodrichnic.github.io/blob/master/HW%204.1/README.md) - [Sketch](https://goodrichnic.github.io/HW%204.1/)
