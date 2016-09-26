@@ -27,7 +27,7 @@ Add Your Homework
 -	Michael Musick - [Blog Entry](https://github.com/michaelmusick/michaelmusick.github.io/tree/master/340/classEx/week-1-1) - [Sketch](https://michaelmusick.github.io/340/classEx/week-1-1/)
 -       Stephen Round - [Blog Entry](https://github.com/StephenRound/StephenRound.github.io/tree/master/week3.1) - [Sketch](https://stephenround.github.io/week3.1/week3.1sketch/)
 -   Xijie Ren - [Blog Entry](https://github.com/Xijie1/Xijie1.github.io) - [Sketch](https://xijie1.github.io/HW_A3/)
--	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-3) - [Sketch](https://xijie1.github.io/HW_A4/)
+-	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-3) - [Sketch](https://xijie1.github.io/HW_A3/)
 -       Marcus Milyko - [Blog Entry](https://github.com/akasharose/akasharose.github.io/tree/master/Week%203.2%20Assignment) - [Sketch](https://akasharose.github.io/Week%203.2%20Assignment/)
 -	Nic Goodrich - [Blog Entry](https://github.com/goodrichnic/goodrichnic.github.io/blob/master/HW3.2/README.md) - [Sketch](https://goodrichnic.github.io/HW3.2/)
 -	Colby Lorch - [Blog Entry](https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/3_2Assignment/32Assignment.js) - [Sketch](https://ColbyJackL.github.io/340_InteractiveMedia/3_2Assignment/32Assignment.js/)
