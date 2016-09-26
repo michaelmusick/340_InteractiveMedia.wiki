@@ -16,3 +16,4 @@
 -	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-4) - [Sketch](https://caseconnorb.github.io/week-4/)
 -       Stephen Round - [Blog Entry](https://github.com/StephenRound/StephenRound.github.io/tree/master/week4.1) - [Sketch](https://stephenround.github.io/week4.1/week4.1sketch/)
 -       Marcus Milyko - [Blog Entry] (https://github.com/akasharose/akasharose.github.io/tree/master/Week%204.1%20Assignment) - [Sketch] (https://akasharose.github.io/Week%204.1%20Assignment/)
+-   Xijie Ren - [Blog Entry](https://github.com/Xijie1/Xijie1.github.io) - [Sketch](https://xijie1.github.io/HW_A4/)
