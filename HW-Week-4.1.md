@@ -18,3 +18,4 @@
 -       Marcus Milyko - [Blog Entry] (https://github.com/akasharose/akasharose.github.io/tree/master/Week%204.1%20Assignment) - [Sketch] (https://akasharose.github.io/Week%204.1%20Assignment/)
 -   Xijie Ren - [Blog Entry](https://github.com/Xijie1/Xijie1.github.io) - [Sketch](https://xijie1.github.io/HW_A4/)
 - Nic Goodrich - [Blog Entry](https://github.com/goodrichnic/goodrichnic.github.io/blob/master/HW%204.1/README.md) - [Sketch](https://goodrichnic.github.io/HW%204.1/)
+- Colby Lorch - [Blog Entry] (https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/HW_4_2) - [Sketch](https://ColbyJackL.github.io/340_InteractiveMedia/HW_4_2/)
