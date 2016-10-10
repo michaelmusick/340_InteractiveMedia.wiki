@@ -44,4 +44,4 @@ _The Final version will be due by Mon, Oct 10th_
 -
 
 #### Add your homework here
--
+- Marcus Milyko - [Blog Entry](https://github.com/akasharose/akasharose.github.io/tree/master/Week%206.1%20Assignment) - [Sketch](https://akasharose.github.io/Week%206.1%20Assignment/)
