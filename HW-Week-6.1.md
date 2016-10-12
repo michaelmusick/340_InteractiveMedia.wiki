@@ -47,3 +47,4 @@ _The Final version will be due by Mon, Oct 10th_
 - Marcus Milyko - [Blog Entry](https://github.com/akasharose/akasharose.github.io/tree/master/Week%206.1%20Assignment) - [Sketch](https://akasharose.github.io/Week%206.1%20Assignment/)
 -	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-6) - [Sketch](https://caseconnorb.github.io/week-6/)
 -       Stephen Round - [Blog Entry](https://github.com/StephenRound/StephenRound.github.io/tree/master/week6.1) - [Sketch](https://stephenround.github.io/week6.1/)
+--       Nic Goodrich - [Blog Entry](https://github.com/goodrichnic/goodrichnic.github.io/tree/master/HW%206.1) - [Sketch](goodrichnic.github.io/HW 6.1/)
