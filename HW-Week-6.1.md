@@ -48,3 +48,5 @@ _The Final version will be due by Mon, Oct 10th_
 -	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-6) - [Sketch](https://caseconnorb.github.io/week-6/)
 -       Stephen Round - [Blog Entry](https://github.com/StephenRound/StephenRound.github.io/tree/master/week6.1) - [Sketch](https://stephenround.github.io/week6.1/)
 - Nic Goodrich [Sketch] (https://goodrichnic.github.io/HW%206.1/) - [Blog Entry] (https://github.com/goodrichnic/goodrichnic.github.io/tree/master/HW%206.1)
+-       kyle gustafson - [Blog Entry]
+(https://github.com/SN0WH0USE/SN0WH0USE.github.io/blob/master/wk6/readme.md) - [Sketch](https://sn0wh0use.github.io/wk6/)
