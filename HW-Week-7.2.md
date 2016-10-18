@@ -25,4 +25,4 @@ Choose one of the following two HW specifications
 - 
 
 #### Add your homework here
-- 
+-	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-7) - [Sketch](https://caseconnorb.github.io/week-7/)
