@@ -26,5 +26,4 @@ Choose one of the following two HW specifications
 
 #### Add your homework here
 -	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-7) - [Sketch](https://caseconnorb.github.io/week-7/)
-
 -       Stephen Round - [Blog](https://github.com/StephenRound/StephenRound.github.io/tree/master/week7.1) -[Sketch](https://stephenround.github.io/week7.1/)
