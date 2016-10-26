@@ -29,4 +29,4 @@ Choose one of the following two HW specifications
 -       Stephen Round - [Blog](https://github.com/StephenRound/StephenRound.github.io/tree/master/week7.1) -[Sketch](https://stephenround.github.io/week7.1/)
 -      Kyle Gustafson - [Blog](https://github.com/SN0WH0USE/SN0WH0USE.github.io/blob/master/w7) -[Sketch](https://SN0WH0USE.github.io/w7)
 -       Xijie Ren - [Blog](https://github.com/Xijie1/Xijie1.github.io/tree/master/HW_A7.2)) -[Sketch](https://xijie1.github.io/HW_A7.2/)
-
+-      Marcus Milyko - [Blog](https://github.com/akasharose/akasharose.github.io/tree/master/Week%207.2%20Assignment) - [Sketch](https://akasharose.github.io/Week%207.2%20Assignment/)
