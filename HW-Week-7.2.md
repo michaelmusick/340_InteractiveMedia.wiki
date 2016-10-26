@@ -28,4 +28,5 @@ Choose one of the following two HW specifications
 -	Connor Case - [Blog Entry](https://github.com/caseconnorb/caseconnorb.github.io/tree/master/week-7) - [Sketch](https://caseconnorb.github.io/week-7/)
 -       Stephen Round - [Blog](https://github.com/StephenRound/StephenRound.github.io/tree/master/week7.1) -[Sketch](https://stephenround.github.io/week7.1/)
 -      Kyle Gustafson - [Blog](https://github.com/SN0WH0USE/SN0WH0USE.github.io/blob/master/w7) -[Sketch](https://SN0WH0USE.github.io/w7)
+-       Xijie Ren - [Blog](https://github.com/Xijie1/Xijie1.github.io/tree/master/HW_A7.2)) -[Sketch](https://xijie1.github.io/HW_A7.2/)
 
