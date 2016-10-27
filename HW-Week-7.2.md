@@ -30,3 +30,4 @@ Choose one of the following two HW specifications
 -      Kyle Gustafson - [Blog](https://github.com/SN0WH0USE/SN0WH0USE.github.io/blob/master/w7) -[Sketch](https://SN0WH0USE.github.io/w7)
 -       Xijie Ren - [Blog](https://github.com/Xijie1/Xijie1.github.io/tree/master/HW_A7.2)) -[Sketch](https://xijie1.github.io/HW_A7.2/)
 -      Marcus Milyko - [Blog](https://github.com/akasharose/akasharose.github.io/tree/master/Week%207.2%20Assignment) - [Sketch](https://akasharose.github.io/Week%207.2%20Assignment/)
+-       Colby Lorch - [Blog](https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/HW_7_2) -[Sketch](https://colbyJackL.github.io/340_InteractiveMedia/HW_7_2/)
