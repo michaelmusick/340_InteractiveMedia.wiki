@@ -32,4 +32,4 @@ Choose one of the following two HW specifications
 -      Marcus Milyko - [Blog](https://github.com/akasharose/akasharose.github.io/tree/master/Week%207.2%20Assignment) - [Sketch](https://akasharose.github.io/Week%207.2%20Assignment/)
 -       Colby Lorch - [Blog](https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/HW_7_2) -[Sketch](https://colbyJackL.github.io/340_InteractiveMedia/HW_7_2/)
 -       Nic Goodrich - [Blog] (https://github.com/goodrichnic/goodrichnic.github.io/tree/master/Pac-Man)
- -[Sketch](https://goodrichnic.github.io/Pac-Man/)
+ -[Sketch](https://goodrichnic.github.io/Pac-Man/) --- Here are my projects for Monday [fluuu.id labs] (http://labs.fluuu.id/box-physics/) [Tom Cosm Sleepy Track] (https://www.facebook.com/events/627606437408545/) 
