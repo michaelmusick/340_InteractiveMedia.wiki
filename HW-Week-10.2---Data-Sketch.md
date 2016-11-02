@@ -13,4 +13,4 @@ The sketch should display something interesting about this data. The goals for t
 4. Contemplate how this data can be used artistically or communicated through visualization.
 
 ### Submissions
-- Name [link](#)
+- Marcus Milyko and Connor Case [Sketch](https://akasharose.github.io/json%20Practice%20(guest%20Starring%20Connor)/)
