@@ -16,3 +16,7 @@ These links can be to the artists homepage, their youtube or other media page, o
 - Colby Lorch    
    - [David Mcleod - Polymorphism] (https://www.behance.net/gallery/32573785/Polymorphism)     
    - [Earth - Wind & Ocean Currents Map] (https://earth.nullschool.net)  
+
+- Marcus Milyko (Does know how one finds inspiration in people)
+  - [Michel Ancel - Game Designer for 'Raymond', 'Beyond Good and Evil', Art Director for 'Child of Light' (https://en.wikipedia.org/wiki/Michel_Ancel)
+  - [Supergiant Games - Favorite artistic design in games -- 'Bastion', 'Transistor'] (https://www.supergiantgames.com/)
