@@ -22,5 +22,5 @@ These links can be to the artists homepage, their youtube or other media page, o
   - [Supergiant Games - Favorite artistic design in games -- 'Bastion', 'Transistor'] (https://www.supergiantgames.com/)
 
  - Nic Goodrich 
-     -[fluuu.id labs] (http://labs.fluuu.id/box-physics/) 
-     -[Tom Cosm Sleepy Time] (https://www.facebook.com/events/627606437408545/) 
+  - [fluuu.id labs] (http://labs.fluuu.id/box-physics/) 
+  -[Tom Cosm Sleepy Time] (https://www.facebook.com/events/627606437408545/) 
