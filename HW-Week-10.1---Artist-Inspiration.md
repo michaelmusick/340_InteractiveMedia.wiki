@@ -24,3 +24,7 @@ These links can be to the artists homepage, their youtube or other media page, o
 - Nic Goodrich 
  -[fluuu.id labs] (http://labs.fluuu.id/box-physics/) 
  -[Tom Cosm Sleepy Time] (https://www.facebook.com/events/627606437408545/) 
+
+-kyle gustafson
+ - [keiji inane] (http://megaman.capcom.com)
+ - [biolab] (http://playbiolab.com)
