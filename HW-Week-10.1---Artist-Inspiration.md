@@ -20,3 +20,7 @@ These links can be to the artists homepage, their youtube or other media page, o
 - Marcus Milyko (Does know how one finds inspiration in people)
   - [Michel Ancel - Game Designer for 'Raymond', 'Beyond Good and Evil', Art Director for 'Child of Light'] (https://en.wikipedia.org/wiki/Michel_Ancel)
   - [Supergiant Games - Favorite artistic design in games -- 'Bastion', 'Transistor'] (https://www.supergiantgames.com/)
+
+ - Nic Goodrich 
+     [fluuu.id labs] (http://labs.fluuu.id/box-physics/) 
+     [Tom Cosm Sleepy Time] (https://www.facebook.com/events/627606437408545/) 
