@@ -8,6 +8,7 @@ These links can be to the artists homepage, their youtube or other media page, o
 - Michael Musick
     - [Eden: An evolutionary Sonic Ecosystem - Jon McCormack](https://vimeo.com/11032248)
     - [Tristan Perich - Microtonal Wall at Interaccess - Walkthrough](https://vimeo.com/45225412)
+
 - Cody R. Decker
--[Aaron Campbell - new school artist of the digital world] (https://www.behance.net/ecstatic)
--[MICHAEL O - futurisitc and elegant] (http://www.bymichaelo.com)  
+     -[Aaron Campbell - new school artist of the digital world] (https://www.behance.net/ecstatic)
+     -[MICHAEL O - futurisitc and elegant] (http://www.bymichaelo.com)  
