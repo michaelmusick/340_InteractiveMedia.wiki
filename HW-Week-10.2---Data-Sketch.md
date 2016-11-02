@@ -16,3 +16,5 @@ The sketch should display something interesting about this data. The goals for t
 - Marcus Milyko and Connor Case [Sketch](https://akasharose.github.io/json%20Practice%20(guest%20Starring%20Connor)/)
 
 - Stephen Round [Blog Entry](https://github.com/StephenRound/StephenRound.github.io/tree/master/week9.1) - [Sketch (check blog first)](https://stephenround.github.io/week9.1/)
+
+-Nic Goodrich [Blog Entry] (null) - [Sketch] (goodrichnic.github.io/Data set test/)
