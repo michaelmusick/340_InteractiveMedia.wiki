@@ -28,3 +28,7 @@ These links can be to the artists homepage, their youtube or other media page, o
 -kyle gustafson
  - [keiji inane] (http://megaman.capcom.com)
  - [biolab] (http://playbiolab.com)
+
+- Connor Case
+  - [David Whyte - Minimalist Geometric Animation Artist] (https://beesandbombs.tumblr.com/); [Article with more of his work] (http://www.thisiscolossal.com/2014/06/dizzying-geometric-gifs-by-david-whyte/)
+  - [Ty Dale - Shape Based Digital Art] (http://tydale.ca/projects)
