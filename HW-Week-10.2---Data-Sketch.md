@@ -17,7 +17,7 @@ The sketch should display something interesting about this data. The goals for t
 
 - Stephen Round [Blog Entry](https://github.com/StephenRound/StephenRound.github.io/tree/master/week9.1) - [Sketch (check blog first)](https://stephenround.github.io/week9.1/)
 
--Nic Goodrich [Blog Entry] (null) - [Sketch] (goodrichnic.github.io/Data set test/)
+-Nic Goodrich [Blog Entry] (null) - [Sketch] (https://goodrichnic.github.io/Data_set_test/)
 
 - Cody Decker & Colby Lorch [Blog Entry](https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/HW_10-2) - [Sketch](https://ColbyJackL.github.io/340_InteractiveMedia/HW_10-2/)
 - Xijie Ren [Blog Entry]
