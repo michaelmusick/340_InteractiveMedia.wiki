@@ -20,3 +20,5 @@ The sketch should display something interesting about this data. The goals for t
 -Nic Goodrich [Blog Entry] (null) - [Sketch] (goodrichnic.github.io/Data set test/)
 
 - Cody Decker & Colby Lorch [Blog Entry](https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/HW_10-2) - [Sketch](https://ColbyJackL.github.io/340_InteractiveMedia/HW_10-2/)
+- Xijie Ren [Blog Entry]
+(https://github.com/Xijie1/Xijie1.github.io/tree/master/HW_A10.2)- [Sketch] (https://xijie1.github.io/HW_A10.2/)
