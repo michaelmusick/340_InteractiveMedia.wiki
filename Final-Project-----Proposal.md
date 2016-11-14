@@ -23,3 +23,4 @@ For the proposal, you should include the following:
 - Xijie Ren [final project proposal] (https://xijie1.github.io/HW_Final%20Project/readme.md)
 - Marcus Milyko [Final Project Proposal] (https://github.com/akasharose/akasharose.github.io)
 - Stephen Round [Final Project Proposal] (https://github.com/StephenRound/StephenRound.github.io/tree/master/RoundFinalProject)
+- Nic Goodrich [Final Project Proposal] (https://github.com/goodrichnic/goodrichnic.github.io/blob/master/README.md)
