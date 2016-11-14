@@ -22,3 +22,4 @@ For the proposal, you should include the following:
 - Kyle Gustafson [final project proposal] (https://github.com/SN0WH0USE/SN0WH0USE.github.io/blob/master/final/readme.md)
 - Xijie Ren [final project proposal] (https://xijie1.github.io/HW_Final%20Project/readme.md)
 - Marcus Milyko [Final Project Proposal] (https://github.com/akasharose/akasharose.github.io)
+- Stephen Round [Final Project Proposal] (https://github.com/StephenRound/StephenRound.github.io/tree/master/RoundFinalProject)
