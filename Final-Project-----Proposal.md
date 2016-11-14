@@ -19,3 +19,4 @@ For the proposal, you should include the following:
 ## Project Proposal Submissions
 - Name [link](#)
 - Connor Case [Final Project Proposal] (https://github.com/caseconnorb/caseconnorb.github.io/tree/master/final-project-proposal)
+- Kyle Gustafson [final project proposal] (https://github.com/SN0WH0USE/SN0WH0USE.github.io/blob/master/final/readme.md)
