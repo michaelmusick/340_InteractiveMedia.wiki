@@ -24,3 +24,4 @@ For the proposal, you should include the following:
 - Marcus Milyko [Final Project Proposal] (https://github.com/akasharose/akasharose.github.io)
 - Stephen Round [Final Project Proposal] (https://github.com/StephenRound/StephenRound.github.io/tree/master/RoundFinalProject)
 - Nic Goodrich [Final Project Proposal] (https://github.com/goodrichnic/goodrichnic.github.io/blob/master/README.md)
+- Colby Lorch [Final Project Proposal] (https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/Final_Project_Proposal)
