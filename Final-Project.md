@@ -14,6 +14,8 @@
     * This paper should include images, code snippets, etc, when relevant. 
 * A readme, like we have always done, serving as an abstract-like overview of your project; including your paper and video. 
 
+#Submissions
+
 - Connor Case [Readme] (https://github.com/caseconnorb/caseconnorb.github.io/tree/master/final-project) - [Final Project] (https://caseconnorb.github.io/final-project/)
 - Xijie Ren [Readme] (https://github.com/Xijie1/Xijie1.github.io/tree/master/HW_Final%20Project/final%20project)- [Final Project] (https://xijie1.github.io/HW_Final%20Project/final%20project/)
 - Marcus Milyko [Readme] (https://github.com/akasharose/akasharose.github.io/tree/master/finalProject)- [Final Project!] (https://akasharose.github.io/finalProject/)
