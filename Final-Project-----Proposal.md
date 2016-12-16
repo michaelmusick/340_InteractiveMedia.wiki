@@ -25,3 +25,4 @@ For the proposal, you should include the following:
 - Stephen Round [Final Project Proposal] (https://github.com/StephenRound/StephenRound.github.io/tree/master/RoundFinalProject)
 - Nic Goodrich [Final Project Proposal] (https://github.com/goodrichnic/goodrichnic.github.io/blob/master/README.md)
 - Colby Lorch [Final Project Proposal] (https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/Final_Project_Proposal)
+- Cody Decker [Final Project Proposal] (https://github.com/CRDecker96/CRDecker96.github.io/blob/master/FinalProjectIdea.md)
