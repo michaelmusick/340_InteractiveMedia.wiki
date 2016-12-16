@@ -52,3 +52,4 @@ _The Final version will be due by Mon, Oct 10th_
 (https://github.com/SN0WH0USE/SN0WH0USE.github.io/blob/master/wk6/readme.md) - [Sketch](https://sn0wh0use.github.io/wk6/)
 - Xijie Ren - [Blog Entry](https://github.com/Xijie1/Xijie1.github.io/tree/master/HW_A6.1) - [Sketch](https://xijie1.github.io/HW_A6.1/)
 - Colby Lorch - [Blog Entry](https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/HW_6) - [Sketch](https://ColbyJackL.github.io/340_InteractiveMedia/HW_6/)
+- Cody Decker- [Blog Entry](https://github.com/CRDecker96/CRDecker96.github.io/tree/master/Week%206) - [Sketch](https://github.com/CRDecker96/CRDecker96.github.io/blob/master/Week%206/sketch.js)
