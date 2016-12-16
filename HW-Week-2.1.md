@@ -29,4 +29,4 @@ Add Your Homework
 -       Nic Goodrich - [Blog Entry] (https://github.com/goodrichnic/goodrichnic.github.io/blob/master/hw2.1/README.md) - [Sketch] (https://goodrichnic.github.io/hw2.1/)
 -       Colby Lorch - [Blog Entry] (https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/Week_2_Drawing) - [Sketch] (https://ColbyJackL.github.io/340_InteractiveMedia/Week_2_Drawing/)
 -	Kyle Gustafson - [Blog Entry](https://github.com/SN0WH0USE/SN0WH0USE.github.io/blob/master/HW-2-1/README.md) - [Sketch](https://sn0wh0use.github.io/HW-2-1/p5%20w%202-1/)
-- Cody Decker- [Blog Entry](https://github.com/CRDecker96/CRDecker96.github.io/blob/master/HW-2/) - [Sketch](https://CRDecker96.github.io/HW-2/)
+- Cody Decker- [Blog Entry](https://github.com/CRDecker96/CRDecker96.github.io/blob/master/HW-2/README.md) - [Sketch](https://github.com/CRDecker96/CRDecker96.github.io/blob/master/HW-2/sketch.js)
