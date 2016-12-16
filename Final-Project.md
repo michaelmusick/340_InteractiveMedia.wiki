@@ -20,3 +20,4 @@
 - Xijie Ren [Readme] (https://github.com/Xijie1/Xijie1.github.io/tree/master/HW_Final%20Project/final%20project)- [Final Project] (https://xijie1.github.io/HW_Final%20Project/final%20project/)
 - Marcus Milyko [Readme] (https://github.com/akasharose/akasharose.github.io/tree/master/finalProject)- [Final Project!] (https://akasharose.github.io/finalProject/)
 - kyle gustafson[Readme] (https://github.com/SN0WH0USE/SN0WH0USE.github.io/blob/master/final/readme.md)- [Final Project!] (https://sn0wh0use.github.io/final/)
+- Cody Decker [Readme] (https://github.com/CRDecker96/CRDecker96.github.io/blob/master/ghost-revolution/FinalProjectIdea.md)- [Final Project!] (https://github.com/CRDecker96/CRDecker96.github.io/blob/master/ghost-revolution/sketch.js)
