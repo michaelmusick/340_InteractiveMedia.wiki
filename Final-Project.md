@@ -13,3 +13,5 @@
 * A PDF paper, describing the build process, similar work, problems, solutions, discoveries, and future directions. 
     * This paper should include images, code snippets, etc, when relevant. 
 * A readme, like we have always done, serving as an abstract-like overview of your project; including your paper and video. 
+
+- Connor Case [Readme] (https://github.com/caseconnorb/caseconnorb.github.io/tree/master/final-project) [Final Project] (https://caseconnorb.github.io/final-project/)
