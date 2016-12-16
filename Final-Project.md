@@ -22,4 +22,4 @@
 - kyle gustafson[Readme] (https://github.com/SN0WH0USE/SN0WH0USE.github.io/blob/master/final/readme.md)- [Final Project!] (https://sn0wh0use.github.io/final/)
 - Cody Decker [Readme] (https://github.com/CRDecker96/CRDecker96.github.io/blob/master/ghost-revolution/FinalProjectIdea.md)- [Final Project!] (https://github.com/CRDecker96/CRDecker96.github.io/blob/master/ghost-revolution/sketch.js)
 - Nic Goodrich [Readme] (https://github.com/goodrichnic/goodrichnic.github.io/blob/master/FINAL/README.md)- [Final] (https://goodrichnic.github.io/FINAL/)
-- Colby Lorch [Readme] (https://github.com/goodrichnic/goodrichnic.github.io/blob/master/FINAL/README.md)- [Final] (https://colbyjackl.github.io/340_InteractiveMedia/Generative_Practice/MP3Visualize1/)
+- Colby Lorch [Readme] (https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/Generative_Practice/MP3Visualize1)- [Final] (https://colbyjackl.github.io/340_InteractiveMedia/Generative_Practice/MP3Visualize1/)
