@@ -25,4 +25,4 @@
 - Nic Goodrich [Readme] (https://github.com/goodrichnic/goodrichnic.github.io/blob/master/FINAL/README.md)- [Final] (https://goodrichnic.github.io/FINAL/)
 - Colby Lorch [Readme] (https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/Generative_Practice/MP3Visualize1)- [Final] (https://colbyjackl.github.io/340_InteractiveMedia/Generative_Practice/MP3Visualize1/)
 
-- Stephen Round [Readme](https://github.com/StephenRound/StephenRound.github.io/tree/master/RoundFinal) - [Final Project](stephenround.github.io/RoundFinal/Final)
+- Stephen Round [Readme](https://github.com/StephenRound/StephenRound.github.io/tree/master/RoundFinal) - [Final Project](https://stephenround.github.io/RoundFinal/Final/)
