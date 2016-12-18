@@ -20,3 +20,4 @@
 - Nic Goodrich - [Blog Entry](https://github.com/goodrichnic/goodrichnic.github.io/blob/master/HW%204.1/README.md) - [Sketch](https://goodrichnic.github.io/HW%204.1/)
 - Colby Lorch - [Blog Entry] (https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/HW_4_2) - [Sketch](https://ColbyJackL.github.io/340_InteractiveMedia/HW_4_2/)
 - Kyle Gustafson - [Blog Entry] (https://github.com/SN0WH0USE.github.io/w4/readme.md) - [Sketch](https://sn0wh0use.github.io/w4/)
+- Cody Decker - [Blog Entry] (https://github.com/CRDecker96/CRDecker96.github.io/blob/master/Week4/README.md) - [Sketch](https://github.com/CRDecker96/CRDecker96.github.io/blob/master/Week4/)
