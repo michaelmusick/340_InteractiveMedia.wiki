@@ -31,6 +31,6 @@ Choose one of the following two HW specifications
 -       Xijie Ren - [Blog](https://github.com/Xijie1/Xijie1.github.io/tree/master/HW_A7.2)) -[Sketch](https://xijie1.github.io/HW_A7.2/)
 -      Marcus Milyko - [Blog](https://github.com/akasharose/akasharose.github.io/tree/master/Week%207.2%20Assignment) - [Sketch](https://akasharose.github.io/Week%207.2%20Assignment/)
 -       Colby Lorch - [Blog](https://github.com/ColbyJackL/ColbyJackL.github.io/tree/master/340_InteractiveMedia/HW_7_2) -[Sketch](https://colbyJackL.github.io/340_InteractiveMedia/HW_7_2/)
--       Cody Decker - [Blog](https://github.com/CRDecker96/CRDecker96.github.io/tree/master/week%207/empty-example) -[Sketch](https://github.com/CRDecker96/CRDecker96.github.io/blob/master/week%207/empty-example/sketch.js)
+-       Cody Decker - [Blog](CRDecker96.github.io/week7/empty-example/README.md) -[Sketch](https://github.com/CRDecker96/CRDecker96.github.io/tree/master/week7/empty-example)
 -       Nic Goodrich - [Blog] (https://github.com/goodrichnic/goodrichnic.github.io/tree/master/Pac-Man)
  -[Sketch](https://goodrichnic.github.io/Pac-Man/) --- Here are my projects for Monday [fluuu.id labs] (http://labs.fluuu.id/box-physics/) [Tom Cosm Sleepy Track] (https://www.facebook.com/events/627606437408545/) 
